@@ -291,6 +291,59 @@
           </div>
         </article>
 
+        <article class="proj">
+          <div class="proj-media"><img src="assets/images/projects/quadruped-go2-vmc.jpg" alt="Unitree Go2 quadruped walking mid-stride in MuJoCo under Virtual Model Control"></div>
+          <div class="proj-body">
+            <div class="proj-top"><span class="proj-idx">P/02</span><span class="proj-tag live">Active · Legged Robots</span></div>
+            <h3>Quadruped Controller Suite for the Unitree Go2</h3>
+            <p>Building a side by side comparison of model based and learned controllers for the Unitree Go2 on a shared MuJoCo and Pinocchio stack covered by 429 tests. Implemented Virtual Model Control with a gait scheduler, Raibert foothold planner, and swing trajectories, walking forward at 0.4 m/s within 0.01 m/s of the command with 2 mm of sideways drift. Found and fixed four gait failures by measuring first, including a rear support collapse caused by body rocking, which a low pass filtered velocity resolved. Convex MPC, whole body control, and an RL policy are next.</p>
+            <div class="proj-foot"><span>Sep 2026 — Present</span></div>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="proj-media"><img src="assets/images/projects/refuel-insert.jpg" alt="Simulated Kinova Gen3 Lite inserting a fuel pipe into the receptor port, with wrist camera and overview insets"></div>
+          <div class="proj-body">
+            <div class="proj-top"><span class="proj-idx">P/03</span><span class="proj-tag">Visual Servoing · Hardware</span></div>
+            <h3>Vision Based Autonomous Refueling with a Robotic Manipulator</h3>
+            <p>Built a vision only connect and disconnect refueling cycle for a lunar rover on a Kinova Gen3 Lite with a single wrist RGB-D camera and no force/torque sensor. ArUco tags localize the dock and pipe, and a depth plane fit refines the port axis from about 20 mm and 20 degrees of error to about 3 mm and 1 degree. Position based visual servoing on the live target pose drives an insertion that advances only while the lateral error stays inside the 2.5 mm radial clearance. Over 40 full cycle trials on the physical arm, the cycle succeeded in 16 of 20 runs on the 80 mm fuel line and 13 of 20 on the 60 mm line, and every insertion failure was a safe abort rather than a jam.</p>
+            <div class="proj-foot"><span>Sep 2026 — Dec 2026</span></div>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="proj-media"><img src="assets/images/projects/ros2-fr3-circle.jpg" alt="Franka FR3 in Gazebo Sim tracking a circular tool path, with desired and measured paths overlaid"></div>
+          <div class="proj-body">
+            <div class="proj-top"><span class="proj-idx">P/04</span><span class="proj-tag">ROS 2 · Planning</span></div>
+            <h3>ROS 2 Control and Planning Stack for the Franka FR3</h3>
+            <p>Built a ROS 2 Jazzy stack for the Franka FR3 with Pinocchio dynamics, a PD and gravity compensation controller in ros2_control, MoveIt 2 planning, and Gazebo Sim, tracking MoveIt tool paths to 1.6 to 1.8 mm RMS. Reimplemented Gaussian process null space manifold generation, corrected two errors in the paper confirmed by its first author, and covered the whole self-motion manifold 12 to 31 times faster than random IK. Reimplemented chance constrained RRT for the full arm, which was safe in 10 of 10 runs under 1 cm obstacle uncertainty where nominal RRT was safe in at most 4 of 10.</p>
+            <div class="proj-foot"><span>Jul 2026 — Dec 2026</span></div>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="proj-media"><img src="assets/images/projects/openmanip-robust-ctc.jpg" alt="Joint position responses of the OpenManipulator-X comparing robust control and computed torque control"></div>
+          <div class="proj-body">
+            <div class="proj-top"><span class="proj-idx">P/05</span><span class="proj-tag">Dynamics · Hardware</span></div>
+            <h3>Model Based and Robust Control of the OpenManipulator-X</h3>
+            <p>Designed computed torque and robust dynamics based controllers for the 4-DOF OpenManipulator-X on an identified dynamic model, with Coulomb friction compensation and a 100 Hz current control loop. On hardware, every joint came to rest within about 1 s, with joints 1 and 2 within 0.3 mrad of the target, and in simulation the robust controller cut RMSE by 19 to 21% on a plant with twice the modeled inertia. Earlier, validated a differential kinematics controller with null space manipulability optimization on the real arm, cutting steady state error from 14 mm to 1.9 mm and reaching 10.5% higher manipulability, within 0.3% of simulation.</p>
+            <div class="proj-foot"><span>Sep 2026 — Dec 2026</span></div>
+          </div>
+        </article>
+
+        <article class="proj">
+          <div class="proj-media split">
+            <img src="assets/images/projects/quadrotor-circle-3d.jpg" alt="3D plot of the desired and actual quadrotor path on the circle trajectory">
+            <img src="assets/images/projects/quadrotor-diamond-3d.jpg" alt="3D plot of the desired and actual quadrotor path on the diamond trajectory">
+          </div>
+          <div class="proj-body">
+            <div class="proj-top"><span class="proj-idx">P/06</span><span class="proj-tag">Geometric Control</span></div>
+            <h3>Geometric Tracking Control of a Quadrotor on SE(3)</h3>
+            <p>Implemented a geometric tracking controller on SE(3) for a Crazyflie 2.X in a PyBullet simulator, defining the attitude error on the rotation matrix so it stays valid far from hover with no Euler angle singularities. Designed the gains from second order models of the attitude and position loops, reaching 2.6 mm position RMSE on a circle and 4.2 mm on a diamond trajectory. Ran sensitivity studies on gains and trajectory speed, tracing the limits to the attitude loop's tilt rate on the diamond and rotor thrust saturation on the circle.</p>
+            <div class="proj-foot"><span>Sep 2026 — Dec 2026</span></div>
+          </div>
+        </article>
+
         <a class="proj proj-end" href="https://github.com/shreehank22" target="_blank" rel="noopener">
           <span class="proj-idx">EOF</span>
           <span class="end-title">More on GitHub</span>
