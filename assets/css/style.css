@@ -213,6 +213,7 @@ h1, h2, h3, h4{ font-family: var(--display); font-weight: 600; letter-spacing: -
 @media (max-width: 860px){ .hero-hello{ font-size: 1.05rem; margin-bottom: 1.1rem; } }
 .hero-sub{ font-family: var(--mono); font-size: clamp(0.95rem, 1.4vw, 1.1rem); color: var(--ink); margin-bottom: 0.5rem; }
 .hero-sub i{ font-style: normal; color: var(--sig); padding: 0 6px; }
+.hero-sub span{ white-space: nowrap; }
 .hero-meta{ font-family: var(--mono); font-size: 0.8rem; color: var(--ink-2); margin-bottom: 2.2rem; }
 .hero-links{ display: flex; gap: 10px; flex-wrap: wrap; }
 
