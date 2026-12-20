@@ -285,8 +285,8 @@
           <div class="proj-media"><img src="assets/images/projects/perception-pipeline.jpg" alt="MuJoCo simulation of the Franka Emika Panda arm performing perception-guided pick and place"></div>
           <div class="proj-body">
             <div class="proj-top"><span class="proj-idx">P/01</span><span class="proj-tag live">Active · Manipulation</span></div>
-            <h3>Perception &amp; Control Pipeline for Redundant Manipulators</h3>
-            <p>Implemented a 6-DOF Cartesian impedance controller for compliant manipulation, reaching 3.8 mm peak and 0.14 mm steady state tracking error. Built a two-camera 3D localization pipeline for the Franka Emika Panda in MuJoCo, achieving 1.4 mm position and 0.1 degree yaw accuracy without learned models. Closed the loop with a pick and place system combining wrist camera pose refinement, damped least squares IK, and contact triggered grasping, validated across 50 randomized trials with a 100% success rate.</p>
+            <h3>Compliant Control Stack for a 7-DOF Manipulator</h3>
+            <p>Built a compliant control stack from scratch for a simulated Franka Emika Panda in MuJoCo, covering custom kinematics, damped least squares IK, Cartesian and joint space impedance, null space posture control, task space computed torque, and admittance control. Verified every controller against closed form predictions derived before each run, with 110 of 110 checks passing. Closed the loop with a camera guided pick and place pipeline under impedance control that succeeded in 20 of 20 randomized trials with a 1.08 mm mean placement error, only 0.07 mm of it from end effector tracking.</p>
             <div class="proj-foot"><span>Jan 2026 — Present</span><a href="https://github.com/shreehank22/Bathsheba-Project-roboai" target="_blank" rel="noopener" class="link">GitHub ↗</a></div>
           </div>
         </article>
