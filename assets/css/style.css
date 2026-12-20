@@ -492,7 +492,8 @@ section{ scroll-margin-top: 64px; }
           mask-image: linear-gradient(90deg, transparent 0, #000 90px, #000 calc(100% - 90px), transparent 100%);
 }
 .proj-pin.is-pinned .proj-track{ overflow: visible; scroll-snap-type: none; will-change: transform; padding-bottom: 8px; }
-.proj-pin.is-pinned .proj-media{ aspect-ratio: auto; height: clamp(160px, 24vh, 300px); }
+.proj-pin.is-pinned .proj-media{ aspect-ratio: auto; height: clamp(160px, 25vh, 320px); background: var(--panel); }
+.proj-pin.is-pinned .proj-media img{ object-fit: contain; }
 .proj-pin.is-pinned .proj{ flex-basis: min(600px, 44vw); }
 .proj-pin.is-pinned .proj-head .chapter-head{ margin-bottom: 26px; padding-bottom: 16px; }
 .proj-pin.is-pinned .proj-hint{ bottom: 44px; }
